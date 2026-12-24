@@ -1,7 +1,7 @@
 # VoiceFlow
 
-Private voice dictation for Windows 11. Hold a key, speak, let go, and tidy text appears at your cursor.
-Speech and text models run on this PC. There is no account and no telemetry.
+Private voice dictation for Windows 11 and Android. Hold a key, speak, let go, and tidy text appears at your cursor.
+Speech and text models run on your own device. There is no account and no telemetry.
 
 ## Install
 
@@ -54,9 +54,13 @@ It offers to start when you join a call in Zoom, Teams, Google Meet, Webex, Slac
 
 ## Use it on Android
 
-Tap a text box in any app and the bubble appears. Tap it, speak, and tap the tick, or hold it while you speak.
+Tap a text box in any app and the bubble appears. Tap it, speak, and tap the tick, or hold it while you speak. The cross cancels.
 Drag it to either side. Drag it to the bottom to hide it for 10 minutes, and shake the phone to bring it back.
-It stays away from password boxes, number fields and banking apps. The phone app has the dictionary, snippets and styles, but not Transforms, command mode or meeting notes.
+It stays away from password boxes, number fields and banking apps.
+
+- **Languages:** English, Dutch, French, German, Italian, Polish and Spanish (Settings > Languages). Tidying up and styles work in English.
+- **What is kept:** choose in Settings > Local data storage whether dictations stay, disappear after a day, or are never stored.
+- The phone app has the dictionary, snippets and styles, but not Transforms, command mode or meeting notes.
 
 ## Good to know
 
