@@ -1,79 +1,111 @@
-# VoiceFlow
+<p align="center"><img src="docs/images/logo.png" width="96" alt=""></p>
+<h1 align="center">VoiceFlow</h1>
+<p align="center"><b>Speak instead of typing, in any app. Your voice never leaves your device.</b></p>
+<p align="center">
+  <a href="https://github.com/NandiVardhan2007/VoiceFlow-Releases/releases/latest"><img src="https://img.shields.io/github/v/release/NandiVardhan2007/VoiceFlow-Releases?label=version&color=6C358C" alt="Newest version"></a>
+  <img src="https://img.shields.io/badge/Windows%2011-supported-1A1A1A" alt="Windows 11">
+  <img src="https://img.shields.io/badge/Android%2013%2B-supported-1A1A1A" alt="Android 13 or later">
+  <img src="https://img.shields.io/badge/price-free-1A1A1A" alt="Free">
+</p>
 
-Private voice dictation for Windows 11 and Android. Hold a key, speak, let go, and tidy text appears at your cursor.
-Speech and text models run on your own device. There is no account and no telemetry.
+Hold a key, talk, and let go. VoiceFlow writes what you said at your cursor: punctuated, with the "um"s and slips removed.
+There is no account, no subscription, no word limit and no tracking. Speech is recognised on your own computer or phone, so it also works offline.
+
+<p align="center"><img src="docs/images/windows.png" width="820" alt="VoiceFlow on Windows, showing recent dictations in English and Telugu"></p>
+
+## Highlights
+
+- **Works everywhere you type:** chats, mail, documents, browsers, code editors and terminals
+- **English and Telugu, even in one sentence.** VoiceFlow notices which one you speak: `నేను meeting కి five minutes late అవుతాను.`
+- **Says what you meant.** "Let's meet at 2, actually 3" becomes "Let's meet at 3."
+- **Your words, your way:** a personal dictionary, snippets for text you repeat, and a writing style for each kind of app
+- **Meeting notes** *(Windows)* that write down both sides of a call, without a bot joining it
+- **Private by design.** Recordings and text stay on your device, and you decide how long they are kept
 
 ## Install
 
-**Windows 11:** paste this into PowerShell or Terminal:
+| | |
+|---|---|
+| **Windows 11** | [Download the setup](https://github.com/NandiVardhan2007/VoiceFlow-Releases/releases/latest), or paste this into PowerShell:<br>`irm https://raw.githubusercontent.com/NandiVardhan2007/VoiceFlow-Releases/main/install.ps1 \| iex` |
+| **Android 13 or later** | [Download the .apk](https://github.com/NandiVardhan2007/VoiceFlow-Releases/releases/latest) on your phone and open it |
 
-    irm https://raw.githubusercontent.com/NandiVardhan2007/VoiceFlow-Releases/main/install.ps1 | iex
+VoiceFlow looks for new versions by itself and asks before installing one.
 
-Or download **VoiceFlow-Setup** from [Releases](https://github.com/NandiVardhan2007/VoiceFlow-Releases/releases/latest) and open it.
-Windows may say "Windows protected your PC", because the file is not signed. Choose **More info > Run anyway**.
-It installs for you only and needs no administrator rights. Remove it from Windows Settings > Apps.
+<details>
+<summary><b>Windows shows a warning</b></summary>
 
-**Android 13 or later:** download the **.apk** from [Releases](https://github.com/NandiVardhan2007/VoiceFlow-Releases/releases/latest) on the phone and open it.
-Everything it needs is inside. If Android calls the Accessibility setting "restricted", open the app's info page, tap the three dots and choose *Allow restricted settings*.
+The setup is not signed yet, so Windows may say "Windows protected your PC". Choose **More info**, then **Run anyway**.
+VoiceFlow installs for you only and needs no administrator rights. Remove it any time in Settings > Apps.
+</details>
 
-Both apps look for new versions by themselves and ask before installing one.
+<details>
+<summary><b>Android calls the setting "restricted"</b></summary>
 
-On Windows you can dictate straight away with a small built-in speech model. The accurate one (660 MB) downloads by itself and takes over when it is ready.
-[Ollama](https://ollama.com/download/windows) is optional. With it, a language model (3.3 GB) also fixes grammar, rewrites text, and sums up meetings.
-Without it, dictation works the same and is tidied with simpler rules.
-
-It lives near the clock: click its icon for the window, right-click for the menu.
-Needs about 1.5 GB of free memory. A graphics card with 6 GB makes the language model fast.
+Open VoiceFlow's app info page, tap the three dots at the top, and choose **Allow restricted settings**. Then turn VoiceFlow on under Accessibility.
+Android needs this so that VoiceFlow can show its bubble and type for you. It stays away from password boxes and banking apps.
+</details>
 
 ## Use it on Windows
 
 | Do this | To |
 |---|---|
-| Hold **Caps Lock** | Dictate (Shift + Caps Lock still switches capitals) |
-| Tap **Caps Lock** twice, or **Ctrl + Win + Space** | Dictate without holding; press again to finish |
+| Hold **Caps Lock** | Dictate. Shift + Caps Lock still switches capitals |
+| Tap **Caps Lock** twice, or **Ctrl + Win + Space** | Dictate without holding. Press again to finish |
 | **Esc** | Cancel, with a moment to undo |
-| **Alt + Shift + Z** / **X** | Paste / copy the last dictation |
-| **Win + Alt + 1** / **2** | Polish the selected text / turn it into an AI prompt |
-| **Win + Alt + O** | See what the last rewrite changed |
-| **Win + Alt + S** | Scratchpad |
+| **Alt + Shift + Z** or **X** | Paste or copy the last dictation again |
+| **Win + Alt + 1** or **2** | Polish the selected text, or turn it into an AI prompt |
 | **Win + Alt + M** | Start or stop meeting notes |
-| Hold **Ctrl + Win + Alt** | Command mode (turn it on in Settings) |
+| **Win + Alt + S** | Open the scratchpad |
+| Hold **Ctrl + Win + Alt** | Give a command. Turn this on in Settings first |
 
-Every shortcut can be changed in Settings, with up to four each, including the middle and side mouse buttons.
-Quit other dictation apps first. Two apps cannot share the same key.
+Every shortcut can be changed in Settings. If you use another dictation app, quit it first, because two apps cannot share a key.
 
-## Meeting notes
-
-Notetaker writes down both sides of a call, or a conversation in the room, and then writes a summary with decisions and next steps.
-It offers to start when you join a call in Zoom, Teams, Google Meet, Webex, Slack, Discord or WhatsApp. No bot joins the meeting.
-
-- **Tell the others first.** In many places recording without consent is against the law.
-- Lines are labelled "You" (your microphone) and "Them" (the computer's sound). It cannot tell several people on the other side apart, but you can give them one name.
-- Headphones give the cleanest result. Without them VoiceFlow removes the echo of the speakers from your side.
-- Summaries need Qwen. A one-minute conversation takes about 20 seconds, and long meetings take minutes. Recordings are deleted after 7 days; the text stays.
+You can dictate right after installing. The accurate speech models then download by themselves: 660 MB for English, and 137 MB for Telugu if you use it.
 
 ## Use it on Android
 
-Tap a text box in any app and the bubble appears. Tap it, speak, and tap the tick, or hold it while you speak. The cross cancels.
-Drag it to either side. Drag it to the bottom to hide it for 10 minutes, and shake the phone to bring it back.
-It stays away from password boxes, number fields and banking apps.
+<p align="center"><img src="docs/images/android.png" width="820" alt="VoiceFlow on Android: how it works, writing styles and settings"></p>
 
-- **Languages:** English, Dutch, French, German, Italian, Polish and Spanish (Settings > Languages). Tidying up and styles work in English.
-- **What is kept:** choose in Settings > Local data storage whether dictations stay, disappear after a day, or are never stored.
-- The phone app has the dictionary, snippets and styles, but not Transforms, command mode or meeting notes.
+Tap a text box in any app and a small bubble appears beside the keyboard. Tap it, speak, and tap the tick, or hold it while you speak.
+Drag it to either side of the screen. Drag it to the bottom to hide it for 10 minutes, and shake the phone to bring it back.
+
+## Meeting notes
+
+VoiceFlow offers to take notes when you join a call in Zoom, Teams, Google Meet, Webex, Slack, Discord or WhatsApp.
+It writes down your microphone as "You" and the computer's sound as "Them", and can sum the meeting up with decisions and next steps.
+
+**Tell the others first.** In many places, recording without consent is against the law.
+
+## Languages
+
+| Language | Windows | Android |
+|---|---|---|
+| English | Yes | Yes |
+| Telugu, also mixed with English | Yes, in Telugu script or English letters | In the next version |
+| Dutch, French, German, Italian, Polish, Spanish | Yes | Yes |
+| 18 more European languages | Yes | No |
+
+Tidying up and writing styles work in English.
+
+## Privacy
+
+- Your voice is turned into text on your device. Nothing you say is sent anywhere.
+- Recordings are deleted after 24 hours unless you choose otherwise. Text stays until you delete it, or is never stored if you prefer.
+- VoiceFlow goes online only to download speech models, to look for a new version, and when you ask it to open a web search.
+- It never appears in password fields.
 
 ## Good to know
 
-- **Speed:** 10 seconds of speech takes about 1.6 to 1.8 seconds to appear with tidying on, and under 1 second with it off (Style > Auto Cleanup > None).
-- **Other sound is muted** while you dictate. In Settings > System you can turn that off, or pause the music instead.
-- **On battery** Windows slows the graphics chip, so VoiceFlow stops waiting for the language model and uses its own rules.
-  They handle fillers, "at 2, actually 3", spoken punctuation and lists, but not general grammar. It tries again when you plug in.
-- **Programs running as administrator** cannot receive text. Windows blocks it. VoiceFlow says so and offers Copy.
-- **Recordings** are deleted after 24 hours. Text stays until you delete it. Both are in `%LOCALAPPDATA%\VoiceFlow`.
-- **Clipboard:** pasting borrows it for about a second, then puts back what was there. Programs that watch the clipboard,
-  such as an Android emulator, can see the dictated text.
-- **Language:** in India, VoiceFlow notices by itself whether you speak English, Telugu, or both in one sentence. Elsewhere, choose Settings > General > Language > Automatic.
-  It downloads a 137 MB model once, and writes Telugu in Telugu script or in English letters. Tidying up, styles and punctuation are simpler there than in English.
-  For other European languages, choose "European languages".
-- It goes online only to download models, and to open a web search you ask for.
+- **Speed:** on a laptop with an Intel i5-13450HX, a sentence appears in well under a second after you stop speaking. Tidying up with the optional language model adds about a second.
+- **Memory:** about 1.5 GB on Windows.
+- **Optional language model:** with [Ollama](https://ollama.com/download/windows) and Qwen (3.3 GB), VoiceFlow also fixes grammar, rewrites text and sums up meetings. Everything else works without it.
+- **Accuracy:** no speech recognition is perfect. Add names and unusual words to the Dictionary, so they are spelled your way.
+- **Programs running as administrator** cannot receive text, because Windows blocks it. VoiceFlow says so and offers to copy the text instead.
+- **Clipboard:** pasting borrows it for about a second, then puts back what was there.
+
+## Help and ideas
+
+Something does not work, or you have an idea? [Open an issue](https://github.com/NandiVardhan2007/VoiceFlow-Releases/issues). Please add your VoiceFlow version, and what you said and what it wrote.
+
+VoiceFlow is free to use. It is built on the work of others, including NVIDIA Parakeet, AI4Bharat IndicConformer, Cactus Whistle, ONNX Runtime and Qt. Their licences are listed in `THIRD_PARTY.txt` in the installation folder.
 
