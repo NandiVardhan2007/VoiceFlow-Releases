@@ -72,6 +72,8 @@ It stays away from password boxes, number fields and banking apps.
 - **Recordings** are deleted after 24 hours. Text stays until you delete it. Both are in `%LOCALAPPDATA%\VoiceFlow`.
 - **Clipboard:** pasting borrows it for about a second, then puts back what was there. Programs that watch the clipboard,
   such as an Android emulator, can see the dictated text.
-- **Language:** set to English. To dictate in other European languages, choose "Detect automatically" in Settings > General.
+- **Language:** in India, VoiceFlow notices by itself whether you speak English, Telugu, or both in one sentence. Elsewhere, choose Settings > General > Language > Automatic.
+  It downloads a 137 MB model once, and writes Telugu in Telugu script or in English letters. Tidying up, styles and punctuation are simpler there than in English.
+  For other European languages, choose "European languages".
 - It goes online only to download models, and to open a web search you ask for.
 
