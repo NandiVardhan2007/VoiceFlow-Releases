@@ -11,7 +11,7 @@ main() {
     command -v curl >/dev/null || stop "This needs curl. Install it, then try again."
     machine=$(uname -m)
     case "$(uname -s)" in
-        Darwin) case "$machine" in arm64) kind='mac-arm64\.dmg' ;; *) kind='mac-x64\.dmg' ;; esac ;;
+        Darwin) case "$machine" in arm64) kind='mac-arm64\.dmg' ;; *) stop "VoiceFlow needs a Mac with an Apple chip (M1 or newer)." ;; esac ;;
         Linux) [ "$machine" = x86_64 ] || stop "VoiceFlow for Linux needs a 64-bit Intel or AMD computer."; kind='linux-x64\.AppImage' ;;
         *) stop "On Windows, use the PowerShell command from the project page." ;;
     esac
@@ -47,6 +47,7 @@ main() {
         mv -f "$work/app" "$folder/VoiceFlow.AppImage"
         curl -fsSL -o "$icons/voiceflow.png" https://raw.githubusercontent.com/NandiVardhan2007/VoiceFlow-Releases/main/logo.png || true
         printf '[Desktop Entry]\nType=Application\nName=VoiceFlow\nComment=Private voice dictation\nExec="%s"\nIcon=voiceflow\nCategories=Utility;Accessibility;\n' "$folder/VoiceFlow.AppImage" >"$menu/voiceflow.desktop"
+        command -v fusermount3 >/dev/null || command -v fusermount >/dev/null || printf '  If it does not open, install the package fuse3.\n'
         nohup "$folder/VoiceFlow.AppImage" >/dev/null 2>&1 &
     fi
     printf '  Done. VoiceFlow is opening.\n\n'
